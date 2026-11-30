@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="ironmanpersian"
+version="0.1.0"
+displayName="Iron Man فارسی"
+description='''مود شروع Iron Man با Mark 1 و رابط فارسی.'''
